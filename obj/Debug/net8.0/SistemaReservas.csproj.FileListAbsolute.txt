@@ -1,0 +1,14 @@
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\bin\Debug\net8.0\SistemaReservas.exe
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\bin\Debug\net8.0\SistemaReservas.deps.json
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\bin\Debug\net8.0\SistemaReservas.runtimeconfig.json
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\bin\Debug\net8.0\SistemaReservas.dll
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\bin\Debug\net8.0\SistemaReservas.pdb
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\obj\Debug\net8.0\SistemaReservas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\obj\Debug\net8.0\SistemaReservas.AssemblyInfoInputs.cache
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\obj\Debug\net8.0\SistemaReservas.AssemblyInfo.cs
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\obj\Debug\net8.0\SistemaReservas.csproj.CoreCompileInputs.cache
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\obj\Debug\net8.0\SistemaReservas.dll
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\obj\Debug\net8.0\refint\SistemaReservas.dll
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\obj\Debug\net8.0\SistemaReservas.pdb
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\obj\Debug\net8.0\SistemaReservas.genruntimeconfig.cache
+C:\Users\yuris\source\repos\ConsoleProject\SistemaReservas\obj\Debug\net8.0\ref\SistemaReservas.dll
